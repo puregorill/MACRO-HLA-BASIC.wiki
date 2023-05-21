@@ -1,4 +1,4 @@
-# Welcome to the MACRO-HLA-BASIC wiki and the Quick Guide to "hello world"
+# Welcome to the MACRO HLA BASIC wiki and the Quick Guide to "hello world"
 
 Let's start with the usual "hello world" code.
 I will explain the whole process using [C64Studio](https://github.com/GeorgRottensteiner/C64Studio), because that is what I use. 
