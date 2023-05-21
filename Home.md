@@ -20,7 +20,7 @@ You can usually find the file in newer GTK versions of VICE in the "bin" folder 
 Done, simple as that. The emulator should now be integrated in C64Studio.
 
 
-## Further Settings in C64Studio
+## Further recommended settings in C64Studio
 
 Since MACRO HLA BASIC uses segment overlaps for its structure macros, I strongly recommend disabling the corresponding error message in C64.  
 This could otherwise become very annoying.  
