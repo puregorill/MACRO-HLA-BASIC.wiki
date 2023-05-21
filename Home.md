@@ -14,6 +14,7 @@ However, even for experienced users it is worth taking a look at the detailed in
 Download the folder "MACRO HLA BASIC" from github. It is best to download the entire repository.  
 In the future there may also be a "release", then of course you better download this one.  
 After downloading, I recommend keeping the folder safe and making a copy of it and renaming it to your project.
+We have not yet defined the string "s_hello_world" that we want to output on the screen. A print command with an immediately following string in inverted commas does not exist in MACRO HLA BASIC.
 
 ## Quick Step 2: Load "Solution" with C64 Studio
 
