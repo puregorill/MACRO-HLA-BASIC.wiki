@@ -26,6 +26,7 @@ After loading, it should have "main.asm" open. This is the place where you will 
 Now comes the easy part.  
 In the file "main.asm" write your program code between the line beginning with !byte" (this is a C64 basic stub) and the "rts".  
 Write the command "+PRINTABSS s_hello_world" (the "+" is obligatory and indicates that it is a macro).  
+
 We have not yet defined the string "s_hello_world" that we want to output on the screen. A print command with an immediately following string in inverted commas does not exist in MACRO HLA BASIC.  
 So write the following under the "rts":
 s_hello_world:  
