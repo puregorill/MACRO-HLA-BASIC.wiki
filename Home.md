@@ -15,9 +15,14 @@ Download the folder "MACRO HLA BASIC" from github. It is best to download the en
 In the future there may also be a "release", then of course you better download this one.  
 After downloading, I recommend keeping the folder safe and making a copy of it and renaming it to your project.
 
-
 ## Quick Step 2: Load "Solution" with C64 Studio
 
+Open C64Studio.  
+In "File -> Open -> Solution or Project" open the file "MACRO HLA BASIC.s64" from the "MACRO HLA BASIC" folder (or the folder with the name you chose when renaming in the previous step).  
+
+## Quick Step 3: 
+
+After loading, it should have "main.asm" open. This is the place where you will write your MACRO HLA BASIC code.
 
 
 
