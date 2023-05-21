@@ -22,7 +22,9 @@ In "File -> Open -> Solution or Project" open the file "MACRO HLA BASIC.s64" fro
 
 ## Quick Step 3: Code our actual "hello world" program
 
-After loading, it should have "main.asm" open. This is the place where you will write your MACRO HLA BASIC code.
+After loading, it should have "main.asm" open. This is the place where you will write your MACRO HLA BASIC code.  
+Now comes the easy part.  
+In the file "main.asm" write your program code between the line beginning with !byte" (this is a C64 basic stub) and the "rts".
 
 
 
