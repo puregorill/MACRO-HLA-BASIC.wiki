@@ -24,8 +24,8 @@ In "File -> Open -> Solution or Project" open the file "MACRO HLA BASIC.s64" fro
 
 After loading, it should have "main.asm" open. This is the place where you will write your MACRO HLA BASIC code.  
 Now comes the easy part.  
-In the file "main.asm" write your program code between the line beginning with !byte" (this is a C64 basic stub) and the "rts".
-
+In the file "main.asm" write your program code between the line beginning with !byte" (this is a C64 basic stub) and the "rts".  
+Write the command "+PRINTABSS s_hello_world" (the "+" is obligatory and indicates that it is a macro).
 
 
 
