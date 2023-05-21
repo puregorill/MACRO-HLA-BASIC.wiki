@@ -14,7 +14,7 @@ To what extent C64Studio will work under [Mono](https://www.mono-project.com/) f
 ## Download VICE Emulator and integrate it in C64Studio
 
 Download [VICE Emulator](https://vice-emu.sourceforge.io/) and unzip it.  
-Click on "File -> Setup Wizard" in C64Studio. Locate a file called "x64sc.exe" in your VICE folder (it could also just be called x64.exe) (usually found in the newer GTK versions of VICE in the "bin" folder) and specify it as a path using the "..." button located to the right of the emulator path field.
+Click on "File -> Setup Wizard" in C64Studio. Locate a file called "x64sc.exe" in your VICE folder (it could also just be called x64.exe). You can usually find the file in the newer GTK versions of VICE in the "bin" folder (if not just search for it) and specify it as a path using the "..." button located to the right of the emulator path field.
 
 
 ## Settings in C64Studio
