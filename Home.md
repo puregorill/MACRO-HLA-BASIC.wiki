@@ -11,9 +11,9 @@ I will provide a step by step guide.
 Download and install the [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) release. You may still need [.NET](https://dotnet.microsoft.com/en-us/download/dotnet-framework) from Microsoft.  
 To what extent C64Studio will work under [Mono](https://www.mono-project.com/) for Linux is beyond me.
 
-## Download VICE C64 Emulator
+## Download VICE Emulator and integrate it in C64Studio
 
-Download [VICE C64 Emulator](https://vice-emu.sourceforge.io/) and unzip it.
+Download [VICE Emulator](https://vice-emu.sourceforge.io/) and unzip it.
 
 
 ## Settings in C64Studio
