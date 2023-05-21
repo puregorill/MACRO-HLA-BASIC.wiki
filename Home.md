@@ -8,6 +8,6 @@ I will provide a step by step guide.
 ## Download and install the C64Studio
 Download and install the C64Studio release. You may still need .NET from Microsoft.
 
-# Step 2: Settings in C64Studio
+## Step 2: Settings in C64Studio
 
 
