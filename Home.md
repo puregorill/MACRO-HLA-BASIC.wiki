@@ -11,7 +11,15 @@ However, even for experienced users it is worth taking a look at the detailed in
 
 ## Quick Step 1: Download MACRO HLA BASIC
 
-Download the entire folder "MACRO HLA BASIC" from github.
+Download the folder "MACRO HLA BASIC" from github. It is best to download the entire repository.  
+If there is possibly a "realease" in the future, this is the first choice.  
+After downloading, I recommend keeping the folder safe and making a copy of it and renaming it to your project.
+
+
+## Quick Step 2: Load "Solution" with C64 Studio
+
+
+
 
 
 # 2. Detailed step-by-step guide
