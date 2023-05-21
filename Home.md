@@ -10,14 +10,12 @@ If you are an experienced user of the C64Studio in combination with the VICE emu
 
 # Detailed step-by-step guide
 
-## Step 1: Dealing with the Installation and preparation of C64Studio including VICE C64 Emulator
-
-### Download and install the C64Studio
+## Step 1: Download and install the C64Studio
 
 Download and install the [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) release. You may also need [.NET](https://dotnet.microsoft.com/en-us/download/dotnet-framework) from Microsoft.  
 To what extent C64Studio will work under [Mono](https://www.mono-project.com/) for Linux is beyond me.
 
-### Download VICE Emulator and integrate it in C64Studio
+## Step 2: Download VICE Emulator and integrate it in C64Studio
 
 Download [VICE Emulator](https://vice-emu.sourceforge.io/) and unzip it.  
 Click on "File -> Setup Wizard" in C64Studio.  
@@ -25,7 +23,7 @@ Locate a file called "x64sc.exe" in your VICE folder (it could also just be call
 You can usually find the file in newer GTK versions of VICE in the "bin" folder (if not just search for it) and specify it as a path using the "..." button located to the right of the emulator path field.  
 Done, simple as that. The emulator should now be integrated in C64Studio.
 
-### Further recommended settings in C64Studio
+## Step 3: Further recommended settings in C64Studio
 
 Since MACRO HLA BASIC uses segment overlaps for its structure macros, I strongly recommend disabling the corresponding error message in C64.  
 This could otherwise become very annoying.  
