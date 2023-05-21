@@ -25,7 +25,7 @@ Done, simple as that. The emulator should now be integrated in C64Studio.
 Since MACRO HLA BASIC uses segment overlaps for its structure macros, I strongly recommend disabling the corresponding error message in C64.  
 This could otherwise become very annoying.  
 Click "File -> Preferences" and look for the tab "Assembler". In this tab, activate the entry "W0001: Segment overlaps" in the category "Ignore Warnings" at the top right.  
-Make sure that "W0001" is also deactivated in the category "Treat Warnings as Errors" just below it.
+Make sure that "W0001" is in opposite to above deactivated in the category "Treat Warnings as Errors" just below it.
 
 
 
