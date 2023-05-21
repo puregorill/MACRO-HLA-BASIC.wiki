@@ -20,7 +20,7 @@ After downloading, I recommend keeping the folder safe and making a copy of it a
 Open C64Studio.  
 In "File -> Open -> Solution or Project" open the file "MACRO HLA BASIC.s64" from the "MACRO HLA BASIC" folder (or the folder with the name you chose when renaming in the previous step).  
 
-## Quick Step 3: 
+## Quick Step 3: Code our actual "hello world" program
 
 After loading, it should have "main.asm" open. This is the place where you will write your MACRO HLA BASIC code.
 
