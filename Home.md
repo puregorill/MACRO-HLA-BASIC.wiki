@@ -32,7 +32,7 @@ The "+" is obligatory and indicates that it is a macro.
 
 We have not yet defined the string "s_hello_world" that we want to output on the screen. A print command with an immediately following string in inverted commas does not exist in MACRO HLA BASIC.  
 
-So write the following under the "rts":
+So write the following below "rts":
 ```
 s_hello_world:  
 !pet "hello world",0  
