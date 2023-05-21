@@ -24,15 +24,22 @@ In "File -> Open -> Solution or Project" open the file "MACRO HLA BASIC.s64" fro
 
 After loading, it should have "main.asm" open. This is the place where you will write your MACRO HLA BASIC code.  
 Now comes the easy part.  
+
 In the file "main.asm" write your program code between the line beginning with !byte" (this is a C64 basic stub) and the "rts".  
 Write the command "+PRINTABSS s_hello_world" (the "+" is obligatory and indicates that it is a macro).  
 
 We have not yet defined the string "s_hello_world" that we want to output on the screen. A print command with an immediately following string in inverted commas does not exist in MACRO HLA BASIC.  
-So write the following under the "rts":
+
+So write the following under the "rts":  
 s_hello_world:  
-  !pet "hello world",0  
+!pet "hello world",0  
 
 The "0" is important, it is the 0-terminator of the string. If you forget it, the C64 may print rubbish beyond the intended string.
+
+## Quick Step 4: Start the program and enjoy
+
+Click "Build -> Build and Run". VICE should open and your program should start.  
+List it, then you will see the Basic stub starting with "SYS". Have fun!
 
 # 2. Detailed step-by-step guide
 
