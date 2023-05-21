@@ -26,7 +26,7 @@ Now comes the easy part.
 In the file "main.asm" write your program code between the line beginning with !byte" (this is a C64 basic stub) and the "rts".  
 Write following command:
 ```
-+PRINTABSS s_hello_world"
++PRINTABSS s_hello_world
 ```
 The "+" is obligatory and indicates that it is a macro.
 
