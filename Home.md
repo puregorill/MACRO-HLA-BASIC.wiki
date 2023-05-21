@@ -6,7 +6,8 @@ I will provide a step-by-step guide.
 
 # Quick guide
 
-If you are an experienced user of the C64Studio in combination with the VICE emulator, then use this quick guide. Otherwise, choose the more detailed step-by-step guide.
+If you are an experienced user of the C64Studio in combination with the VICE emulator, then use this quick guide. Otherwise, choose the more detailed step-by-step guide.  
+However, even for experienced users it is worth taking a look at the detailed instructions. Some C64 Studio settings may still be unfamiliar.
 
 # Detailed step-by-step guide
 
