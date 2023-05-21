@@ -39,7 +39,21 @@ So write the following under the "rts":
 s_hello_world:  
 !pet "hello world",0  
 ```
-The "0" is important, it is the 0-terminator of the string. If you forget it, the C64 may print rubbish beyond the intended string.
+The "0" is important, it is the 0-terminator of the string. If you forget it, the C64 may print rubbish beyond the intended string.  
+
+To be on the safe side, here is the full "hello world" code in "main.asm", so that nothing can go wrong:
+```
+!source "MHLAB Internal\MHLAB Internal.asm"
+*=$0801
+!byte $0B,$08,$0A,$00,$9E,$32,$30,$36,$31,$00,$00,$00
+
++PRINTABSS s_hello_world
+
+rts
+
+s_hello_world:
+  !pet "hello world",0
+```
 
 ## Quick Step 4: Start the program and enjoy
 
