@@ -1,26 +1,24 @@
-# Welcome to the MACRO-HLA-BASIC wiki!  
+# Welcome to the MACRO-HLA-BASIC wiki and the Quick guide to "hello world"
 
 Let's start with the usual "hello world" code.
 I will explain the whole process using [C64Studio](https://github.com/GeorgRottensteiner/C64Studio), because that is what I use. 
 I will provide a step-by-step guide.  
 
-# Quick guide
-
 If you are an experienced user of the C64Studio in combination with the VICE emulator, then use this quick guide. Otherwise, choose the more detailed step-by-step guide.  
 However, even for experienced users it is worth taking a look at the detailed instructions. Some C64Studio settings may still be unfamiliar.
 
-## Quick Step 1: Download MACRO HLA BASIC
+# Quick Step 1: Download MACRO HLA BASIC
 
 Download the folder "MACRO HLA BASIC" from github. It is best to download the entire repository.  
 In the future there may also be a "release", then of course you better download this one.  
 After downloading, I recommend keeping the folder safe and making a copy of it and renaming it to your project.
 
-## Quick Step 2: Load "Solution" with C64 Studio
+# Quick Step 2: Load "Solution" with C64 Studio
 
 Open C64Studio.  
 In "File -> Open -> Solution or Project" open the file "MACRO HLA BASIC.s64" from the "MACRO HLA BASIC" folder (or the folder with the name you chose when renaming in the previous step).  
 
-## Quick Step 3: Code our actual "hello world" program
+# Quick Step 3: Code our actual "hello world" program
 
 After loading, it should have "main.asm" open. This is the place where you will write your MACRO HLA BASIC code.  
 Now comes the easy part.  
@@ -55,7 +53,7 @@ s_hello_world:
   !pet "hello world",0
 ```
 
-## Quick Step 4: Start the program and enjoy
+# Quick Step 4: Start the program and enjoy
 
 Click "Build -> Build and Run". VICE should open and your program should start.  
 List it, then you will see the Basic stub starting with "SYS". Have fun!
