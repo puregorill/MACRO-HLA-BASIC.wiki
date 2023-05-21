@@ -6,7 +6,7 @@ I will provide a step by step guide.
 
 # Step 1: Dealing with the Installation and preparation of C64Studio
 ## Download and install the C64Studio
-Download and install the [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) release. You may still need .NET from Microsoft.
+Download and install the [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) release. You may still need [.NET](https://dotnet.microsoft.com/en-us/download/dotnet-framework) from Microsoft. To what extent C64Studio will work under [Mono](https://www.mono-project.com/) for Linux is beyond me.
 
 ## Settings in C64Studio
 
