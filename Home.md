@@ -4,9 +4,17 @@ Let's start with the usual "Hello World" code.
 I will explain the whole process using [C64Studio](https://github.com/GeorgRottensteiner/C64Studio), because that is what I use. 
 I will provide a step by step guide.  
 
-# Step 1: Dealing with the Installation and preparation of C64Studio
+# Step 1: Dealing with the Installation and preparation of C64Studio including VICE C64 Emulator
+
 ## Download and install the C64Studio
-Download and install the [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) release. You may still need [.NET](https://dotnet.microsoft.com/en-us/download/dotnet-framework) from Microsoft. To what extent C64Studio will work under [Mono](https://www.mono-project.com/) for Linux is beyond me.
+
+Download and install the [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) release. You may still need [.NET](https://dotnet.microsoft.com/en-us/download/dotnet-framework) from Microsoft.  
+To what extent C64Studio will work under [Mono](https://www.mono-project.com/) for Linux is beyond me.
+
+## Download VICE C64 Emulator
+
+Download [VICE C64 Emulator](https://vice-emu.sourceforge.io/) and unzip it.
+
 
 ## Settings in C64Studio
 
