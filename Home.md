@@ -6,7 +6,7 @@ I will provide a step by step guide.
 
 # Step 1: Dealing with the Installation and preparation of C64Studio
 ## Download and install the C64Studio
-Download and install the C64Studio release. You may still need .NET from Microsoft.
+Download and install the [C64Studio](https://github.com/GeorgRottensteiner/C64Studio) release. You may still need .NET from Microsoft.
 
 ## Settings in C64Studio
 
