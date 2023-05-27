@@ -21,7 +21,10 @@ But it is also possible - within limits - to program only with the HLA BASIC mac
 However, this comes with the disadvantage that the code is much longer (and somewhat more cumbersome, because it is not a real high level BASIC) than C64 BASIC.
 
 The whole project and also parts of the code are heavily influenced and inspired by the following project:  
-&emsp;http://wilsonminesco.com/StructureMacros/
+&emsp;http://wilsonminesco.com/StructureMacros/  
+
+I was also very inspired by the language "QUICK" for the Atari 8-bit series:  
+&emsp;https://atariwiki.org/wiki/Wiki.jsp?page=Quick
 <br><br>
 ## For more information please read the github wiki:
 &emsp;https://github.com/puregorill/MACRO-HLA-BASIC/wiki
@@ -34,7 +37,4 @@ C64Studio:
   
 ACME:  
 &emsp;https://sourceforge.net/projects/acme-crossass/  
-&emsp;https://www.c64-wiki.de/wiki/ACME (german site but the [english translation with google](https://www-c64--wiki-de.translate.goog/wiki/ACME?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp) is good enough)  
-  
-
-
+&emsp;https://www.c64-wiki.de/wiki/ACME (german site but the [english translation with google](https://www-c64--wiki-de.translate.goog/wiki/ACME?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp) is good enough)
