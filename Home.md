@@ -29,7 +29,7 @@ The whole project and also parts of the code are heavily influenced and inspired
 I was also very inspired by the language "QUICK" for the Atari 8-bit series:  
 &emsp;https://atariwiki.org/wiki/Wiki.jsp?page=Quick
 
-## Important Links:
+## Important Links
 
 C64Studio:    
 &emsp;https://github.com/GeorgRottensteiner/C64Studio (german speaking author, actual software is in english)  
