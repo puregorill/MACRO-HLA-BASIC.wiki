@@ -7,6 +7,9 @@ I will provide a step-by-step guide.
 If you are an experienced user of the C64Studio in combination with the VICE emulator, then use the quick guide. Otherwise, choose the more detailed step-by-step guide.  
 However, even for experienced users it is worth taking a look at the detailed instructions. Some C64Studio settings may still be unfamiliar.
 
+It is assumed that you are not a complete beginner with BASIC-type programming languages and that you therefore understand the concept of common program structures (such as IF...ENDIF, SELECT...CASE, REPEAT...UNTIL, variables and data sizes etc.) without a basic course.  
+The wiki is not a programming class, but is intended to explain MACRO HLA BASIC.
+
 # MACRO HLA BASIC
 
 ## What is it?
